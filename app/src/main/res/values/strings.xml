@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Thread descarga</string>
+    <string name="titulo_broadcast">Broadcast Dinámico</string>
+</resources>
